@@ -1,0 +1,1 @@
+autodl远程桌面安装libjpeg-turbo和turbovnc
